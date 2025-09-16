@@ -1,0 +1,17 @@
+{
+  "name": "chai-aur-backenend",
+  "version": "1.0.0",
+  "description": "a video series on chai aur backened",
+  "keywords": [
+    "chai",
+    "javascript",
+    "backened"
+  ],
+  "license": "ISC",
+  "author": "Aashish Gaurav",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
